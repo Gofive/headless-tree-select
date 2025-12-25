@@ -1,0 +1,49 @@
+{
+    "name": "headless-tree-select",
+    "version": "1.0.2",
+    "type": "module",
+    "description": "A high-performance, lightweight, and fully customizable headless tree selection component for React.",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "tsup src/index.tsx --format cjs,esm --dts --minify --clean",
+        "dev": "tsup src/index.tsx --format cjs,esm --watch --dts",
+        "test": "vitest"
+    },
+    "keywords": [
+        "react",
+        "headless",
+        "tree-select",
+        "checkbox-tree",
+        "recursive",
+        "component"
+    ],
+    "author": "imwind",
+    "license": "MIT",
+    "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+    },
+    "devDependencies": {
+        "tsup": "^8.5.1",
+        "typescript": "^5.9.3",
+        "vitest": "^4.0.16",
+        "jsdom": "^27.3.0",
+        "@testing-library/react": "^16.3.1",
+        "@testing-library/jest-dom": "^6.9.1",
+        "@types/react": "^19.2.7",
+        "@types/react-dom": "^19.2.3"
+    }
+}

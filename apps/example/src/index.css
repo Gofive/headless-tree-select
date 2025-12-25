@@ -1,0 +1,23 @@
+/* 基础缩进线，增加视觉层级感 */
+.headless-tree-select ul {
+  position: relative;
+}
+
+.headless-tree-select li {
+  position: relative;
+  padding-left: 0.5rem;
+}
+
+/* 隐藏原生 checkbox 默认蓝色，改用 Tailwind 类名或自定义 */
+.headless-tree-select input[type="checkbox"] {
+  cursor: pointer;
+  width: 1rem;
+  height: 1rem;
+  accent-color: #2563eb; /* 蓝色主题 */
+}
+
+/* 悬停效果 */
+.headless-tree-select .node-row:hover {
+  background-color: #f3f4f6;
+  border-radius: 4px;
+}
