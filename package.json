@@ -1,0 +1,21 @@
+{
+  "name": "headless-tree-select-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w headless-tree-select",
+    "dev:lib": "npm run dev -w headless-tree-select",
+    "dev:app": "npm run dev -w example-app",
+    "test": "npm run test -w headless-tree-select",
+    "start": "npm run dev -w example-app",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf node_modules packages/*/node_modules apps/*/node_modules packages/*/dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "version": "0.0.1"
+}
